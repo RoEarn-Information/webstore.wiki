@@ -22,5 +22,5 @@ We may update this Privacy Policy from time to time. Changes will be reflected b
 
 If you have questions about this Privacy Policy, please contact us:
 
-- **Discord**: [[discord.gg/roearnsupport](https://discord.gg/roearnsupport)]
+- **Discord**: [discord.gg/roearnsupport](https://discord.gg/roearnsupport)
 - **Email**: support@roearn.io
