@@ -1,6 +1,6 @@
 # RoEarn Privacy Policy
 
-**Last Updated:** December 6, 2025
+**Last Updated:** December 26, 2025
 
 ## Introduction
 
