@@ -1,6 +1,6 @@
 # RoEarn Privacy Policy
 
-**Last Updated:** December 26, 2025
+**Last Updated:** December 31, 2025
 
 ## Introduction
 
@@ -23,6 +23,4 @@ We may update this Privacy Policy from time to time. Changes will be reflected b
 ## Contact Us
 
 If you have questions about this Privacy Policy, please contact us:
-
-- **Discord**: [discord.gg/roearnsupport](https://discord.gg/roearnsupport)
 - **Email**: support@roearn.io
